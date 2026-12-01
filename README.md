@@ -1,5 +1,5 @@
 # Beyond Dot-Product Layers: 9 Novel PyTorch Architectures vs. Standard MLP and ResNet Across 5 ML Challenges
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24719551.svg)](https://doi.org/10.5281/zenodo.24719551)
 **Author:** Arsenii Shabrov  
 **Framework:** PyTorch | **Evaluation Protocol:** Equal Parameter Budget × 5 Random Seeds (`42, 100, 777, 2024, 9999`)  
 
@@ -61,4 +61,21 @@ Four original architectures outperformed both **Standard MLP** (`78.78% ± 0.72%
 ```bash
 pip install -r requirements.txt
 python run_5seed_benchmark.py
+```
+---
+
+## 📜 Citation
+
+If you use **Beyond-Dot-Product-Architectures** in your research, please cite this benchmark preprint:
+
+```bibtex
+@software{beyond_dot_product_architectures_2026,
+  author       = {Shabrov, Arsenii},
+  title        = {Beyond-Dot-Product-Architectures v1.0.0: 5-Seed Comparative Benchmark \& Preprint},
+  year         = {2026},
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.24719551},
+  url          = {https://doi.org/10.5281/zenodo.24719551}
+}
 ```
