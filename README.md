@@ -1,4 +1,3 @@
-<img width="4174" height="1654" alt="grand_benchmark_results" src="https://github.com/user-attachments/assets/685571ac-ea09-4181-9460-fbac57bd8f68" />
 # Beyond Dot-Product Layers: 9 Novel PyTorch Architectures vs. Standard MLP and ResNet Across 5 ML Challenges
 
 **Author:** Arsenii Shabrov  
@@ -8,7 +7,7 @@ Can physics-inspired, topological, and combinatorial neural layers outperform pa
 
 In this repository, **9 original PyTorch architectures** are benchmarked under strict parameter parity against **Standard MLP** and **ResNet-MLP** baselines across **5 real-world and stress-test challenges** (reported as `mean ± std` over 5 seeds):
 
-![Grand Benchmark Results](./grand_benchmark_results.png)
+![Grand Benchmark Results](<img width="4174" height="1654" alt="grand_benchmark_results" src="https://github.com/user-attachments/assets/685571ac-ea09-4181-9460-fbac57bd8f68" />)
 
 ---
 
