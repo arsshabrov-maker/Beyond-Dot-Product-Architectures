@@ -1,2 +1,1 @@
-# Beyond-Dot-Product-Architectures
-5-Seed Comparative Benchmark of 9 Novel PyTorch Neural Architectures (Activation-Free Routing, Structural Metabolism, Energy Conservation, Superfluidity &amp; Closed-Contour Bases) vs. Parameter-Matched MLP and ResNet.
+<img width="4174" height="1654" alt="grand_benchmark_results" src="https://github.com/user-attachments/assets/685571ac-ea09-4181-9460-fbac57bd8f68" />
