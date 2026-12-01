@@ -7,7 +7,7 @@ Can physics-inspired, topological, and combinatorial neural layers outperform pa
 
 In this repository, **9 original PyTorch architectures** are benchmarked under strict parameter parity against **Standard MLP** and **ResNet-MLP** baselines across **5 real-world and stress-test challenges** (reported as `mean ± std` over 5 seeds):
 
-![Grand Benchmark Results](<img width="4174" height="1654" alt="grand_benchmark_results" src="https://github.com/user-attachments/assets/685571ac-ea09-4181-9460-fbac57bd8f68" />)
+![Grand Benchmark Results]<img width="4174" height="1654" alt="grand_benchmark_results" src="https://github.com/user-attachments/assets/685571ac-ea09-4181-9460-fbac57bd8f68" />
 
 ---
 
