@@ -48,12 +48,12 @@ Four original architectures outperformed both **Standard MLP** (`78.78% ± 0.72%
 ---
 
 ## 🔗 Individual Architecture Repositories & Preprints
-* [`AutopoieticMetabolismNet`](https://github.com) — 6-Agent Hierarchical Structural Metabolism (`DOI: 10.5281/zenodo.24623831`)
-* [`ElasticConservationNet`](https://github.com) — Amplitude-Driven Edge-Budget Conservation (`α + (1 - α) = 1`)
-* [`ConstructiveMultiFloorNet`](https://github.com) — Beam-Search Floor Growth & Raw Passthrough
-* [`PerimeterTopologyNet`](https://github.com) — Closed-Contour Triangle Neuron Bases (`DOI: 10.5281/zenodo.24419342`)
-* [`MultiScaleScannerNet`](https://github.com) — 5-Stream Hierarchical Observers (`DOI: 10.5281/zenodo.24348936`)
-* [`HybridTailNet`](https://github.com) — Dynamic Topological Metadata Tails (`DOI: 10.5281/zenodo.24243847`)
+* [`AutopoieticMetabolismNet`]([https://github.com](https://github.com/arsshabrov-maker/AutopoieticMetabolismNet)) — 6-Agent Hierarchical Structural Metabolism (`DOI: 10.5281/zenodo.24623831`)
+* [`ElasticConservationNet`]([https://github.com](https://github.com/arsshabrov-maker/ElasticConservationNet)) — Amplitude-Driven Edge-Budget Conservation (`α + (1 - α) = 1`)
+* [`ConstructiveMultiFloorNet`]([https://github.com](https://github.com/arsshabrov-maker/ConstructiveMultiFloorNet-v1.0.0-Initial-Release-Preprint)) — Beam-Search Floor Growth & Raw Passthrough
+* [`PerimeterTopologyNet`]([https://github.com](https://github.com/arsshabrov-maker/PerimeterTopologyNet)) — Closed-Contour Triangle Neuron Bases (`DOI: 10.5281/zenodo.24419342`)
+* [`MultiScaleScannerNet`]([https://github.com](https://github.com/arsshabrov-maker/MultiScaleScannerNet)) — 5-Stream Hierarchical Observers (`DOI: 10.5281/zenodo.24348936`)
+* [`HybridTailNet`]([https://github.com](https://github.com/arsshabrov-maker/HybridTailNet)) — Dynamic Topological Metadata Tails (`DOI: 10.5281/zenodo.24243847`)
 
 ---
 
